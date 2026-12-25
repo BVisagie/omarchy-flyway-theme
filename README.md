@@ -14,7 +14,7 @@ Flyway borrows the heavy machinery of *MechWarrior* and the Johannesburg skyline
 omarchy theme install https://github.com/BVisagie/omarchy-flyway-theme
 ```
 
-The download is about 189 MiB. A fresh install opens on **Salt Pan**. Run `omarchy theme bg next` to move through the four scenes or `omarchy theme set flyway` to return to Flyway.
+The theme files take about 104 MiB. A full Git clone downloads about 290 MiB including earlier artwork. A fresh install opens on **Salt Pan**. Run `omarchy theme bg next` to move through the four scenes or `omarchy theme set flyway` to return to Flyway.
 
 Each 3840 × 2160 print has a silent eight-second introduction and a seamless 24-second loop at 30 fps. To skip introductions, run `omarchy theme bg intro disable`. Use `omarchy theme bg intro enable` to bring them back.
 
